@@ -1,4 +1,4 @@
 Latest Parliament register: 2026-12-07
 Registers processed: 51
 MPs scored: 656
-Updated automatically: 2026-12-10T22:24:24.316160+00:00
+Updated automatically: 2026-12-11T23:10:19.643903+00:00
